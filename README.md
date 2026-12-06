@@ -22,7 +22,7 @@ exercise logs back to you.
 ## What Claude can and cannot do
 
 It can read your glucose readings, food, insulin, enzyme and exercise logs,
-saved meals, and your units and goals.
+saved meals, your weight, and your units and goals.
 
 It can add food you tell it you ate, exercise you tell it you did, insulin and
 enzyme doses you tell it you took, and glucose readings you give it. Everything it adds is marked as logged

@@ -2,7 +2,7 @@
   "mcpServers": {
     "glycotrace": {
       "type": "http",
-      "url": "https://wklflsykzbepcilorvjd.supabase.co/functions/v1/mcp"
+      "url": "https://mcp.glycotrace.co.uk/mcp"
     }
   }
 }
