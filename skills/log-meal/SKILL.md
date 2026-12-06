@@ -1,6 +1,6 @@
 ---
 name: log-meal
-description: Log food to the user's GlycoTrace diabetes log from a description. Use when the user says what they ate or drank ("I had a chicken wrap for lunch", "log my breakfast", "I probably had about 60g of carbs at dinner"), shares a photo or a menu of a meal they ate, or asks to add, correct or remove a food, insulin, enzyme or glucose entry in GlycoTrace.
+description: Log food and exercise to the user's GlycoTrace diabetes log from a description. Use when the user says what they ate or drank ("I had a chicken wrap for lunch", "log my breakfast", "I probably had about 60g of carbs at dinner"), shares a photo or a menu of a meal they ate, says what exercise they did ("I ran for half an hour this morning"), or asks to add, correct or remove a food, insulin, enzyme, glucose or exercise entry in GlycoTrace.
 ---
 
 # Logging a meal to GlycoTrace
@@ -42,6 +42,14 @@ effort of logging by hand, so keep it quick.
   are far off, recheck before logging.
 - Fibre is logged separately and is not subtracted from carbs.
 
+## Exercise
+
+When the user says what exercise they did, log it with `log_exercise`: the
+activity, when it started, and your estimate of the calories burned. Pass the
+duration and intensity (Low, Medium or High) only if they told you. Say the
+calorie figure is an estimate. Do not advise on insulin or carbs around
+exercise.
+
 ## Insulin, enzymes and glucose
 
 - Log an insulin dose (`log_insulin`), an enzyme (PERT) dose (`enzyme_units` on
@@ -56,6 +64,8 @@ effort of logging by hand, so keep it quick.
 
 ## Corrections
 
+- An exercise entry cannot be edited: remove it with `remove_entry` and log it
+  again.
 - `update_food_entry` and `remove_entry` work only on entries an assistant
   logged (`logged_by_assistant` is true). Entries the user made in the app are
   theirs to change in the app; say so if asked.

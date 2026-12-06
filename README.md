@@ -1,7 +1,8 @@
 # GlycoTrace for Claude
 
 Tell Claude what you ate and it logs it to [GlycoTrace](https://glycotrace.co.uk),
-the diabetes logbook for people with Type 1, Type 2 and Type 3c diabetes. Ask
+the diabetes logbook for people with Type 1, Type 2 and Type 3c diabetes. Tell
+it what exercise you did and it logs that too. Ask
 how your week went and it reads your glucose, food, insulin, enzyme and
 exercise logs back to you.
 
@@ -23,8 +24,8 @@ exercise logs back to you.
 It can read your glucose readings, food, insulin, enzyme and exercise logs,
 saved meals, and your units and goals.
 
-It can add food you tell it you ate, insulin and enzyme doses you tell it you
-took, and glucose readings you give it. Everything it adds is marked as logged
+It can add food you tell it you ate, exercise you tell it you did, insulin and
+enzyme doses you tell it you took, and glucose readings you give it. Everything it adds is marked as logged
 by an assistant, and it can correct or remove only those entries.
 
 It cannot change or delete anything you logged yourself, and it cannot reach
