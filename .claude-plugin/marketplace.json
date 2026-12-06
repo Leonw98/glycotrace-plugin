@@ -1,0 +1,11 @@
+{
+  "name": "lwdatalabs",
+  "owner": { "name": "LW Data Labs LTD", "url": "https://lwdatalabs.co.uk" },
+  "plugins": [
+    {
+      "name": "glycotrace",
+      "source": "./",
+      "description": "Log meals by describing them and review your GlycoTrace diabetes log."
+    }
+  ]
+}

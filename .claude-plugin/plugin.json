@@ -1,0 +1,20 @@
+{
+  "name": "glycotrace",
+  "version": "0.1.0",
+  "description": "Log meals by describing them and review your glucose, food, insulin and enzyme logs in GlycoTrace, the diabetes logbook for Type 1, Type 2 and Type 3c.",
+  "author": {
+    "name": "LW Data Labs LTD",
+    "url": "https://lwdatalabs.co.uk"
+  },
+  "homepage": "https://glycotrace.co.uk",
+  "license": "MIT",
+  "keywords": [
+    "diabetes",
+    "glucose",
+    "food-log",
+    "type-3c",
+    "pert",
+    "health"
+  ],
+  "privacyPolicyUrl": "https://glycotrace.co.uk/privacy_policy"
+}

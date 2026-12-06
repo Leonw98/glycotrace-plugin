@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glycotrace": {
+      "type": "http",
+      "url": "https://wklflsykzbepcilorvjd.supabase.co/functions/v1/mcp"
+    }
+  }
+}
