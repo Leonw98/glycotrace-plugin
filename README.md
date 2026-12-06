@@ -42,13 +42,13 @@ You need a GlycoTrace account ([Android app](https://play.google.com/store/apps/
 or [web app](https://app.glycotrace.co.uk)).
 
 **Claude (web, desktop):** Settings, then Plugins, then Add marketplace, and
-enter this repository's address. Install GlycoTrace, then connect it under
+enter `https://github.com/Leonw98/glycotrace-plugin`. Install GlycoTrace, then connect it under
 Connectors and sign in.
 
 **Claude Code:**
 
 ```
-/plugin marketplace add <owner>/glycotrace-plugin
+/plugin marketplace add Leonw98/glycotrace-plugin
 /plugin install glycotrace@lwdatalabs
 ```
 
