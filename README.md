@@ -25,8 +25,10 @@ It can read your glucose readings, food, insulin, enzyme and exercise logs,
 saved meals, your weight, and your units and goals.
 
 It can add food you tell it you ate, exercise you tell it you did, insulin and
-enzyme doses you tell it you took, and glucose readings you give it. Everything it adds is marked as logged
-by an assistant, and it can correct or remove only those entries.
+enzyme doses you tell it you took, and glucose readings you give it. Entries
+it adds appear in the Android app and the web app like any other. Behind the
+scenes each one is recorded as added by an assistant, which is how Claude
+knows which entries it may correct or remove: only those.
 
 It cannot change or delete anything you logged yourself, and it cannot reach
 anything else in your account. That limit is enforced by GlycoTrace's
