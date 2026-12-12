@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Leonw98/glycotrace",
+  "title": "GlycoTrace",
+  "description": "Log food, exercise, insulin and glucose to your GlycoTrace diabetes logbook, and review your log.",
+  "version": "0.1.0",
+  "websiteUrl": "https://glycotrace.co.uk/ai-assistant",
+  "repository": { "url": "https://github.com/Leonw98/glycotrace-plugin", "source": "github" },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://mcp.glycotrace.co.uk/mcp" }
+  ]
+}
